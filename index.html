@@ -3,77 +3,124 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Digitalsparkk digital marketing services: SEO, social media marketing, Google Ads and Meta Ads.">
-  <title>Digitalsparkk | Digital Marketing Agency</title>
+  <meta name="description" content="Digitalsparkk is a digital marketing agency offering SEO, social media marketing, Meta Ads, Google Ads, content strategy, and measurable growth campaigns.">
+  <meta name="theme-color" content="#080a10">
+  <title>Digitalsparkk | Digital Marketing That Moves Business Forward</title>
   <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>
+  <style>
+    .hero { grid-template-columns: 1.05fr .95fr; gap: 42px; }
+    .hero-copy { max-width: 700px; }
+    .hero-form-card { position: relative; z-index: 2; width: min(100%, 470px); justify-self: center; padding: 28px; border: 1px solid var(--line); border-radius: 14px; background: linear-gradient(145deg, rgba(20,26,40,.98), rgba(11,15,25,.98)); box-shadow: 0 24px 80px rgba(0,0,0,.32), 0 0 50px rgba(49,92,255,.12); }
+    .hero-form-card h2 { font-size: 1.65rem; letter-spacing: -1px; margin: 0 0 8px; }
+    .hero-form-card>p { color: var(--muted); font-size: .88rem; margin-bottom: 20px; }
+    .hero-form-card .form-row { margin-bottom: 13px; }
+    .hero-form-card .form-row label { font-size: .78rem; }
+    .hero-form-card .form-row input, .hero-form-card .form-row select { padding: 11px 12px; }
+    .quick-form-status { min-height: 1.4em; margin: 12px 0 0; color: var(--lime); font-size: .82rem; }
+    .quick-privacy { margin: 8px 0 0; color: var(--muted); font-size: .7rem; text-align: center; }
+    .proof-strip { display: grid; grid-template-columns: repeat(4,1fr); gap: 1px; padding: 0 9%; background: var(--line); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+    .proof-item { padding: 24px 18px; background: var(--paper); text-align: center; }
+    .proof-item strong { display: block; color: var(--lime); font: 600 1rem 'Space Grotesk',sans-serif; }
+    .proof-item span { display:block; margin-top:4px; color:var(--muted); font-size:.76rem; }
+    .section-lead { max-width: 760px; color: var(--muted); line-height: 1.85; }
+    .service-grid { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 18px; }
+    .service-card { min-height: 0; padding: 28px; }
+    .service-card h3 { font-size: 1.4rem; }
+    .service-card p { line-height: 1.8; }
+    .service-card .service-icon { margin: 18px 0; }
+    .deliverables { padding: 0; margin: 16px 0 0; list-style: none; display:grid; gap:8px; }
+    .deliverables li { position:relative; padding-left:20px; color:var(--muted); font-size:.84rem; line-height:1.55; }
+    .deliverables li::before { content:'✓'; position:absolute; left:0; color:var(--lime); font-weight:700; }
+    .service-fit { display:inline-block; margin-top:18px; padding:6px 10px; border:1px solid var(--line); border-radius:99px; color:#c5cce0; font-size:.72rem; }
+    .agency-details { background: var(--surface); }
+    .agency-grid, .process-grid, .industry-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; }
+    .detail-card, .process-card, .industry-card { padding:24px; border:1px solid var(--line); border-radius:9px; background:var(--paper); }
+    .detail-card h3, .process-card h3, .industry-card h3 { margin:12px 0 10px; font-size:1.15rem; letter-spacing:-.6px; }
+    .detail-card p, .process-card p, .industry-card p { margin:0; color:var(--muted); font-size:.88rem; line-height:1.75; }
+    .detail-icon { color:var(--lime); font-size:1.35rem; }
+    .process { background:#0a0e19; }
+    .process-card { position:relative; background:#0e121c; }
+    .process-card .step { color:var(--lime); font:700 .78rem 'Space Grotesk',sans-serif; letter-spacing:1.4px; }
+    .industries .industry-card { background:var(--surface); }
+    .faq-list { max-width:900px; display:grid; gap:12px; }
+    .faq-list details { padding:19px 22px; border:1px solid var(--line); border-radius:8px; background:var(--surface); }
+    .faq-list summary { cursor:pointer; font-weight:700; list-style:none; }
+    .faq-list summary::-webkit-details-marker { display:none; }
+    .faq-list summary::after { content:'+'; float:right; color:var(--lime); font-size:1.2rem; }
+    .faq-list details[open] summary::after { content:'−'; }
+    .faq-list details p { margin:12px 24px 0 0; color:var(--muted); font-size:.9rem; line-height:1.8; }
+    .closing-cta { padding:70px 9%; text-align:center; background:linear-gradient(120deg,rgba(49,92,255,.17),rgba(198,255,61,.05)); border-top:1px solid var(--line); border-bottom:1px solid var(--line); }
+    .closing-cta h2 { max-width:800px; margin:0 auto 16px; font-size:clamp(2.2rem,4vw,3.8rem); }
+    .closing-cta p { max-width:650px; margin:0 auto 24px; color:var(--muted); }
+    @media(max-width:900px){.hero{grid-template-columns:1fr}.hero-form-card{justify-self:start}.proof-strip{padding:0 5%}.agency-grid,.process-grid,.industry-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    @media(max-width:700px){.hero-form-card{padding:22px}.proof-strip{grid-template-columns:repeat(2,1fr)}.service-grid,.agency-grid,.process-grid,.industry-grid{grid-template-columns:1fr}.closing-cta{padding:55px 6%}}
+  </style>
 </head>
 <body>
   <header class="site-header">
-    <a class="brand" href="#home" aria-label="Digitalsparkk home">
-      <img src="logo.svg" alt="Digitalsparkk logo" class="brand-mark" width="42" height="42">
-      <span class="brand-word">digital<span>sparkk</span><b>.</b></span>
-    </a>
+    <a class="brand" href="#home" aria-label="Digitalsparkk home"><img src="logo.svg" alt="Digitalsparkk logo" class="brand-mark" width="42" height="42"><span class="brand-word">digital<span>sparkk</span><b>.</b></span></a>
     <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation menu">☰</button>
-    <nav class="nav-menu" id="site-nav" aria-label="Main navigation">
-      <a href="#services">Services</a>
-      <a href="#about">About</a>
-      <a href="#contact">Contact</a>
-    </nav>
-    <a class="header-cta" href="#contact">Let's Talk <span aria-hidden="true">↗</span></a>
+    <nav class="nav-menu" id="site-nav" aria-label="Main navigation"><a href="#services">Services</a><a href="#approach">Our approach</a><a href="#industries">Who we help</a><a href="#about">About</a><a href="#faq">FAQs</a><a href="#contact">Contact</a></nav>
+    <a class="header-cta" href="#quick-enquiry">Get a free consultation <span aria-hidden="true">↗</span></a>
   </header>
-
   <main>
     <section class="hero" id="home">
       <div class="hero-copy reveal">
         <p class="eyebrow"><span class="eyebrow-dot"></span> YOUR DIGITAL GROWTH PARTNER</p>
         <h1>Make your brand<br>impossible to <span>ignore.</span></h1>
-        <p class="hero-text">Smart digital marketing that helps your business reach the right people, build trust, and grow online.</p>
-        <div class="hero-actions">
-          <a class="button button-primary" href="#contact">Start a project <span aria-hidden="true">↗</span></a>
-          <a class="text-link" href="#services">Explore services <span aria-hidden="true">↓</span></a>
-        </div>
-        <div class="hero-proof"><span class="proof-mark">✳</span><span>Creative strategy. Clear goals. Meaningful growth.</span></div>
+        <p class="hero-text">Digitalsparkk is a digital marketing agency helping ambitious businesses become easier to discover, more memorable to customers, and more effective at turning attention into enquiries.</p>
+        <div class="hero-actions"><a class="button button-primary" href="#services">Explore our services <span aria-hidden="true">↘</span></a><a class="text-link" href="#approach">How we work <span aria-hidden="true">↓</span></a></div>
+        <div class="hero-proof"><span class="proof-mark">✳</span><span>Clear strategy. Thoughtful creative. Marketing built around your goals.</span></div>
       </div>
-      <div class="hero-art reveal" aria-label="Abstract digital growth illustration">
-        <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
-        <div class="art-core"><span>DS</span><small>GROWTH<br>ENGINE</small></div>
-        <div class="float-card card-top"><span class="mini-icon">↗</span><div><strong>Go further</strong><small>Reach your audience</small></div></div>
-        <div class="float-card card-bottom"><div class="bar-chart"><i></i><i></i><i></i><i></i><i></i></div><div><strong>Think bigger.</strong><small>Grow smarter.</small></div></div>
-        <span class="sparkle sparkle-one">✳</span><span class="sparkle sparkle-two">✦</span>
-      </div>
-    </section>
-
-    <section class="services section" id="services">
-      <div class="section-heading reveal"><p class="eyebrow">WHAT WE DO</p><h2>Digital solutions.<br><span>Real momentum.</span></h2><p>Everything your brand needs to stand out and move forward.</p></div>
-      <div class="service-grid">
-        <article class="service-card reveal"><span class="service-number">01</span><div class="service-icon">⌕</div><h3>Search Engine Optimization</h3><p>Improve search visibility and help the right audience discover your business.</p></article>
-        <article class="service-card reveal"><span class="service-number">02</span><div class="service-icon">◎</div><h3>Social Media Marketing</h3><p>Build an active community with content and strategies designed to convert attention into action.</p></article>
-        <article class="service-card reveal"><span class="service-number">03</span><div class="service-icon">↗</div><h3>Google Ads</h3><p>Put your offer in front of people searching for the products and services you provide.</p></article>
-        <article class="service-card reveal"><span class="service-number">04</span><div class="service-icon">✳</div><h3>Meta Ads</h3><p>Reach new audiences across Facebook and Instagram with focused, performance-driven campaigns.</p></article>
-      </div>
-    </section>
-
-    <section class="about section" id="about">
-      <div class="about-mark reveal">DS<span>.</span></div>
-      <div class="about-copy reveal"><p class="eyebrow">THE DIGITALSPARKK APPROACH</p><h2>Less guesswork.<br><span>More intention.</span></h2><p>We bring creative thinking and practical digital strategy together to help businesses grow with clarity. From positioning to execution, every move is designed to create momentum and measurable returns.</p><a class="button button-primary" href="#contact">Book a strategy call <span aria-hidden="true">↗</span></a></div>
-    </section>
-
-    <section class="contact section" id="contact">
-      <div class="contact-intro reveal"><p class="eyebrow">HAVE A PROJECT IN MIND?</p><h2>Let's make<br><span>it happen.</span></h2><p>Tell us a little about your business and goals. We'll be in touch soon to talk through the best next step.</p><div class="contact-note"><span class="proof-mark">✦</span><span>Fast responses. Clear strategy. Smart execution.</span></div></div>
-      <form class="contact-form reveal" id="contact-form">
-        <div class="form-row"><label for="name">Your name *</label><input id="name" name="name" autocomplete="name" required minlength="2" maxlength="100" placeholder="e.g. Aanya Sharma"></div>
-        <div class="form-row"><label for="email">Email address *</label><input id="email" name="email" type="email" autocomplete="email" required maxlength="254" placeholder="you@example.com"></div>
-        <div class="form-row"><label for="phone">Phone number</label><input id="phone" name="phone" type="tel" autocomplete="tel" maxlength="40" placeholder="Optional"></div>
-        <div class="form-row"><label for="service">What do you need help with?</label><select id="service" name="service"><option value="">Choose a service</option><option>SEO</option><option>Social Media Marketing</option><option>Google Ads</option><option>Meta Ads</option><option>Brand Strategy</option></select></div>
-        <div class="form-row"><label for="message">Tell us about your project *</label><textarea id="message" name="message" required minlength="10" maxlength="5000" rows="4" placeholder="Your goals, challenges, audience, and timeline..."></textarea></div>
-        <button class="button button-primary submit-button" type="submit">Send enquiry <span aria-hidden="true">↗</span></button>
-        <p class="form-status" role="status" aria-live="polite"></p>
-        <p class="privacy-note">Your details are used to respond to your enquiry.</p>
+      <form class="hero-form-card reveal" id="quick-enquiry-form">
+        <p class="eyebrow">A GOOD FIRST STEP</p>
+        <h2>Get a free growth consultation</h2>
+        <p>Share a few details and tell us what you want to improve. We’ll get back to you to discuss the right next step.</p>
+        <div class="form-row"><label for="quick-name">Your name *</label><input id="quick-name" name="name" autocomplete="name" required minlength="2" maxlength="100" placeholder="Your name"></div>
+        <div class="form-row"><label for="quick-email">Email address *</label><input id="quick-email" name="email" type="email" autocomplete="email" required maxlength="254" placeholder="you@example.com"></div>
+        <div class="form-row"><label for="quick-phone">Phone number</label><input id="quick-phone" name="phone" type="tel" autocomplete="tel" maxlength="40" placeholder="Optional"></div>
+        <div class="form-row"><label for="quick-service">What do you need help with? *</label><select id="quick-service" name="service" required><option value="">Choose a service</option><option>SEO services</option><option>Social media marketing (SMM)</option><option>Meta Ads (Facebook and Instagram)</option><option>Google Ads</option><option>Multiple services / not sure yet</option></select></div>
+        <button class="button button-primary submit-button" type="submit">Request a consultation <span aria-hidden="true">↗</span></button>
+        <p class="quick-form-status" role="status" aria-live="polite"></p>
+        <p class="quick-privacy">Your information is only used to respond to your enquiry.</p>
       </form>
     </section>
-  </main>
+    <div class="proof-strip" aria-label="Our marketing principles"><div class="proof-item"><strong>Strategy first</strong><span>Built around your business goals</span></div><div class="proof-item"><strong>Audience focused</strong><span>Reach the people who matter</span></div><div class="proof-item"><strong>Creative with purpose</strong><span>Content and campaigns with a job to do</span></div><div class="proof-item"><strong>Measure and improve</strong><span>Learn from performance over time</span></div></div>
 
-  <footer class="site-footer"><a class="brand footer-brand" href="#home"><img src="logo.svg" alt="Digitalsparkk logo" class="brand-mark" width="36" height="36"><span class="brand-word">digital<span>sparkk</span><b>.</b></span></a><p>Ideas that spark growth.</p><span>© <span data-current-year></span> Digitalsparkk</span></footer>
+    <section class="services section" id="services">
+      <div class="section-heading reveal"><p class="eyebrow">DIGITAL MARKETING SERVICES</p><h2>One focused team.<br><span>More ways to grow.</span></h2><p class="section-lead">We bring the right channels together around your customers and commercial goals. Here’s what our services can include—we’ll tailor the mix to your priorities, market, and budget.</p></div>
+      <div class="service-grid">
+        <article class="service-card reveal"><span class="service-number">01 / ORGANIC SEARCH</span><div class="service-icon">⌕</div><h3>SEO services</h3><p>Help more of the right people find your business when they search. Our SEO work builds a stronger search foundation and improves the usefulness, discoverability, and authority of your website.</p><ul class="deliverables"><li>SEO audit covering technical issues, indexing, site structure, and on-page opportunities</li><li>Keyword and search-intent research mapped to your services and audience</li><li>On-page optimization for titles, descriptions, headings, internal links, and key landing pages</li><li>Technical recommendations for crawlability, mobile usability, page experience, and site health</li><li>Content briefs and topic planning to answer customer questions and build topical relevance</li><li>Local SEO support, including Google Business Profile guidance and local landing-page recommendations</li><li>Search performance monitoring, insights, and prioritized next steps</li></ul><span class="service-fit">Best for: long-term visibility and qualified organic traffic</span></article>
+        <article class="service-card reveal"><span class="service-number">02 / SOCIAL PRESENCE</span><div class="service-icon">◎</div><h3>Social media marketing (SMM)</h3><p>Turn your social channels into a consistent, recognizable part of your customer experience. We combine planning, creative direction, publishing support, and community insight.</p><ul class="deliverables"><li>Social channel audit, audience review, and platform recommendations</li><li>Content pillars, monthly calendars, campaign themes, and posting plans</li><li>Creative direction and platform-native copywriting for posts, stories, and short-form video</li><li>Profile and bio optimization with clear calls to action and consistent brand presentation</li><li>Publishing coordination and practical guidance for a sustainable content rhythm</li><li>Community engagement recommendations and response guidelines</li><li>Monthly reporting on reach, engagement, audience growth, and content learnings</li></ul><span class="service-fit">Best for: brand awareness, community, and ongoing customer connection</span></article>
+        <article class="service-card reveal"><span class="service-number">03 / META ADVERTISING</span><div class="service-icon">✳</div><h3>Meta Ads services</h3><p>Reach potential customers across Facebook and Instagram with paid campaigns designed around a clear audience, message, and action—not just impressions.</p><ul class="deliverables"><li>Campaign and account review, objective selection, and campaign structure planning</li><li>Audience strategy using relevant prospecting, retargeting, and customer segments</li><li>Ad concept development, copy variations, and creative recommendations</li><li>Campaign setup support for lead generation, website traffic, sales, or awareness goals</li><li>Pixel and conversion-event tracking recommendations, subject to your website setup</li><li>Ongoing budget, placement, audience, and creative optimization</li><li>Performance reporting with clear observations and test ideas</li></ul><span class="service-fit">Best for: audience reach, lead generation, and product promotion</span></article>
+        <article class="service-card reveal"><span class="service-number">04 / GOOGLE ADVERTISING</span><div class="service-icon">↗</div><h3>Google Ads services</h3><p>Connect with people actively searching for the products or services you offer. We help plan and manage campaigns with relevance, measurement, and ongoing refinement in mind.</p><ul class="deliverables"><li>Account and conversion tracking review, plus campaign opportunity assessment</li><li>Keyword research, search-intent grouping, and negative-keyword planning</li><li>Search campaign structure, ad copy, assets, and landing-page recommendations</li><li>Campaign setup support for Search and suitable Google campaign types</li><li>Bid, budget, location, and search-term monitoring and optimization</li><li>Conversion tracking recommendations to understand meaningful actions</li><li>Regular reporting on spend, clicks, leads, and opportunities to improve</li></ul><span class="service-fit">Best for: high-intent searches and demand capture</span></article>
+      </div>
+      <p class="section-lead reveal" style="margin-top:24px">Deliverables are shaped to each engagement. Platform access, ad spend, creative production, and third-party tools are discussed and agreed before work begins; advertising budgets are separate from agency fees.</p>
+    </section>
+
+    <section class="agency-details section" id="about">
+      <div class="section-heading reveal"><p class="eyebrow">MEET DIGITALSPARKK</p><h2>A practical partner<br>for <span>ambitious growth.</span></h2><p class="section-lead">We’re a digital marketing agency focused on helping businesses make confident decisions online. We connect strategy and execution so your marketing feels coordinated, understandable, and tied to what matters to your business.</p></div>
+      <div class="agency-grid">
+        <article class="detail-card reveal"><span class="detail-icon">⌖</span><h3>We start by listening</h3><p>Before recommending channels, we want to understand your offer, customers, sales journey, competitive landscape, current marketing, and what success means to you.</p></article>
+        <article class="detail-card reveal"><span class="detail-icon">✳</span><h3>We make the plan clear</h3><p>You’ll know what we recommend, why it matters, what we’ll deliver, which inputs we need, and how progress will be reviewed. No mystery strategy or unexplained jargon.</p></article>
+        <article class="detail-card reveal"><span class="detail-icon">↗</span><h3>We improve as we learn</h3><p>Digital marketing is iterative. We review campaign and channel signals, share what we learn, and use that context to prioritize sensible improvements.</p></article>
+      </div>
+      <div class="about section" style="margin:72px -9% -100px;padding-left:9%;padding-right:9%"><div class="about-mark reveal">DS<span>.</span></div><div class="about-copy reveal"><p class="eyebrow">THE DIGITALSPARKK APPROACH</p><h2>Less guesswork.<br><span>More intention.</span></h2><p>We bring creative thinking and practical digital strategy together to help businesses grow with clarity. From positioning and channel selection to campaign execution and reporting, every activity should have a purpose and a way to learn from the outcome.</p><p>We believe good agency work is collaborative: your knowledge of your business meets our marketing perspective. Together, we can build a plan that fits your stage, resources, and priorities instead of forcing a one-size-fits-all package.</p><a class="button button-primary" href="#contact">Talk through your goals <span aria-hidden="true">↗</span></a></div></div>
+    </section>
+
+    <section class="process section" id="approach"><div class="section-heading reveal"><p class="eyebrow">HOW WE WORK TOGETHER</p><h2>A clear path from<br><span>ideas to action.</span></h2><p class="section-lead">A thoughtful process keeps the work focused and helps everyone understand what happens next.</p></div><div class="process-grid"><article class="process-card reveal"><span class="step">STEP 01</span><h3>Discover and understand</h3><p>We discuss your business, audience, offer, past marketing, challenges, budget, and desired outcomes. We ask questions before making assumptions.</p></article><article class="process-card reveal"><span class="step">STEP 02</span><h3>Audit and prioritize</h3><p>We review relevant channels and identify opportunities, obstacles, and quick wins. Recommendations are ranked by likely value and practical effort.</p></article><article class="process-card reveal"><span class="step">STEP 03</span><h3>Plan the right mix</h3><p>We create a focused roadmap covering channels, audiences, key messages, deliverables, measurement, responsibilities, and timelines.</p></article><article class="process-card reveal"><span class="step">STEP 04</span><h3>Build and launch</h3><p>With access and approvals in place, we prepare campaigns, content, and supporting recommendations, then coordinate a careful launch.</p></article><article class="process-card reveal"><span class="step">STEP 05</span><h3>Measure and learn</h3><p>We review available performance data against agreed objectives, explain what it means, and flag areas that may need further testing.</p></article><article class="process-card reveal"><span class="step">STEP 06</span><h3>Optimize and grow</h3><p>We use the learnings to refine the plan, improve campaign quality, and keep activity aligned with changing customer and business needs.</p></article></div></section>
+
+    <section class="industries section" id="industries"><div class="section-heading reveal"><p class="eyebrow">WHO WE HELP</p><h2>Marketing that fits<br><span>your kind of business.</span></h2><p class="section-lead">Channel strategy depends on your customers and sales journey. We can tailor the work for different business models and stages.</p></div><div class="industry-grid"><article class="industry-card reveal"><span class="detail-icon">◇</span><h3>Local and service businesses</h3><p>Build local discoverability, clarify service pages, and create campaigns that help interested customers take the next step.</p></article><article class="industry-card reveal"><span class="detail-icon">▣</span><h3>E-commerce and product brands</h3><p>Coordinate product discovery, social storytelling, paid promotion, and landing-page recommendations across the customer journey.</p></article><article class="industry-card reveal"><span class="detail-icon">⌘</span><h3>Startups and growing teams</h3><p>Establish a focused digital foundation, learn which messages resonate, and prioritize channels as the business grows.</p></article><article class="industry-card reveal"><span class="detail-icon">◎</span><h3>Professional services</h3><p>Strengthen expertise-led content and search visibility, and create a clear path from discovery to a qualified enquiry.</p></article><article class="industry-card reveal"><span class="detail-icon">✦</span><h3>Education and wellness</h3><p>Share useful, audience-aware information and create responsible campaigns that help people understand your offering.</p></article><article class="industry-card reveal"><span class="detail-icon">↗</span><h3>Established businesses</h3><p>Review existing activity, find gaps or inefficiencies, and align marketing priorities with current business objectives.</p></article></div></section>
+
+    <section class="section" id="faq"><div class="section-heading reveal"><p class="eyebrow">COMMON QUESTIONS</p><h2>Good questions.<br><span>Clear answers.</span></h2></div><div class="faq-list reveal"><details><summary>Which services can Digitalsparkk provide?</summary><p>Our core services are SEO, social media marketing (SMM), Meta Ads for Facebook and Instagram, and Google Ads. We can discuss combining services when a joined-up plan makes sense.</p></details><details><summary>Can I choose just one service?</summary><p>Yes. We can focus on a single priority, such as an SEO review or paid advertising management, and make recommendations based on your goals and readiness.</p></details><details><summary>What do you need from us to get started?</summary><p>Usually a conversation about your goals, audience, offer, current marketing, timeline, and budget. Depending on the work, we may also need access to your website, analytics, social accounts, or advertising platforms.</p></details><details><summary>How soon will we see results?</summary><p>Timing varies by channel, competition, website condition, budget, and conversion journey. Paid campaigns can begin collecting data after launch, while SEO is generally a longer-term effort. We’ll set realistic expectations for your situation and avoid promising guaranteed rankings or results.</p></details><details><summary>Is advertising spend included in your fee?</summary><p>Advertising platform spend is separate from agency fees unless a written proposal explicitly says otherwise. We’ll discuss budgets, account ownership, and responsibilities before campaigns begin.</p></details><details><summary>Will I receive reports and updates?</summary><p>We agree on an update and reporting rhythm for each engagement. Reports focus on relevant activity, outcomes, observations, and practical next steps—not numbers without context.</p></details><details><summary>Do you guarantee rankings, leads, or sales?</summary><p>No responsible agency can guarantee outcomes controlled by search engines, ad platforms, market conditions, and customer decisions. We commit to clear work, careful measurement, and ongoing learning—not guaranteed results.</p></details></div></section>
+
+    <section class="closing-cta"><p class="eyebrow">READY TO MAKE YOUR NEXT MOVE?</p><h2>Let’s find the right marketing plan for <span>your business.</span></h2><p>Start with a straightforward conversation about your goals. We’ll help you understand which channels and next steps may fit.</p><a class="button button-primary" href="#quick-enquiry">Get a free consultation <span aria-hidden="true">↗</span></a></section>
+
+    <section class="contact section" id="contact"><div class="contact-intro reveal"><p class="eyebrow">HAVE A PROJECT IN MIND?</p><h2>Let’s make<br><span>it happen.</span></h2><p>Have more context to share? Send us a detailed enquiry and tell us about your business, current marketing, priorities, and timeline. We’ll use it to start a useful conversation.</p><div class="contact-note"><span class="proof-mark">✳</span><span>Thoughtful recommendations. Clear communication. Marketing with purpose.</span></div></div>
+      <form class="contact-form reveal" id="contact-form"><div class="form-row"><label for="name">Your name *</label><input id="name" name="name" autocomplete="name" required minlength="2" maxlength="100" placeholder="Your name"></div><div class="form-row"><label for="email">Email address *</label><input id="email" name="email" type="email" autocomplete="email" required maxlength="254" placeholder="you@example.com"></div><div class="form-row"><label for="phone">Phone number</label><input id="phone" name="phone" type="tel" autocomplete="tel" maxlength="40" placeholder="Optional"></div><div class="form-row"><label for="service">What do you need help with?</label><select id="service" name="service"><option value="">Choose a service</option><option>SEO services</option><option>Social media marketing (SMM)</option><option>Meta Ads</option><option>Google Ads</option><option>Multiple services / strategy</option><option>Not sure yet</option></select></div><div class="form-row"><label for="message">Tell us about your project *</label><textarea id="message" name="message" required minlength="10" maxlength="5000" rows="5" placeholder="Your goals, audience, challenges, timeline, and what you’d like marketing to achieve..."></textarea></div><button class="button button-primary submit-button" type="submit">Send detailed enquiry <span aria-hidden="true">↗</span></button><p class="form-status" role="status" aria-live="polite"></p><p class="privacy-note">Your details are used to respond to your enquiry.</p></form>
+    </section>
+  </main>
+  <footer class="site-footer"><a class="brand footer-brand" href="#home"><img src="logo.svg" alt="Digitalsparkk logo" class="brand-mark" width="36" height="36"><span class="brand-word">digital<span>sparkk</span><b>.</b></span></a><p>Strategy, creativity, and digital marketing made clearer.</p><span>© <span data-current-year></span> Digitalsparkk</span></footer>
 </body>
 </html>
